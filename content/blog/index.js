@@ -1,3 +1,5 @@
+import OpcVsPvtLtd, { metadata as opcVsPvtLtd } from "./opc-vs-private-limited-company-2026.mdx";
+import UdyamRegistration, { metadata as udyamRegistration } from "./udyam-registration-2026.mdx";
 import PvtLtdRegistration, { metadata as pvtLtdRegistration } from "./private-limited-company-registration-india-2026.mdx";
 import PvtLtdVsLlp, { metadata as pvtLtdVsLlp } from "./private-limited-vs-llp-2026.mdx";
 import PvtLtdCompliance, { metadata as pvtLtdCompliance } from "./private-limited-company-compliance-checklist-2026.mdx";
@@ -9,6 +11,8 @@ import IecCodeGuide, {
   `export const metadata` block, then register it here with its slug.
 */
 const entries = [
+  { slug: "opc-vs-private-limited-company-2026", metadata: opcVsPvtLtd, Content: OpcVsPvtLtd },
+  { slug: "udyam-registration-2026", metadata: udyamRegistration, Content: UdyamRegistration },
   { slug: "private-limited-vs-llp-2026", metadata: pvtLtdVsLlp, Content: PvtLtdVsLlp },
   { slug: "private-limited-company-registration-india-2026", metadata: pvtLtdRegistration, Content: PvtLtdRegistration },
   { slug: "private-limited-company-compliance-checklist-2026", metadata: pvtLtdCompliance, Content: PvtLtdCompliance },
